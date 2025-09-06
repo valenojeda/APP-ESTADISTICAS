@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Estadísticas FUBB</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>📊 Estadísticas de Jugadores FUBB</h1>
+
+    <form id="buscar-form">
+      <input type="text" id="nombre" placeholder="Nombre del jugador" required />
+      <input type="text" id="club" placeholder="Club" required />
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div id="resultado"></div>
+
+    <table id="tabla-jugadores">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Club</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Las filas se insertan con JS -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
